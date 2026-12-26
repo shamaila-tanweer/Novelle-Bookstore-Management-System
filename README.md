@@ -1,6 +1,6 @@
 # Novelle - Bookstore Management System
 
-A menu-driven Java console application for a small bookstore. It was built as a university micro project (team of three).
+A menu-driven Java console application for a small bookstore. It was built as a university micro project.
 
 ## Features
 - Show all books with author, genre, price and stock
